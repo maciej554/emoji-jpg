@@ -1,0 +1,134 @@
+<resources>
+    <string name="app_name">FotoEmoji</string>
+    <string name="ime_name">Klawiatura FotoEmoji</string>
+    <string name="ime_subtype_polish">Polski (FotoEmoji)</string>
+    <string name="ime_subtype_english">English (FotoEmoji)</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Start</string>
+    <string name="nav_library">Moje Emoji</string>
+    <string name="nav_settings">Ustawienia</string>
+
+    <!-- Home / Setup -->
+    <string name="home_headline">Twoje zdjęcia jako emoji</string>
+    <string name="home_subtitle">Włącz klawiaturę FotoEmoji i wysyłaj własne naklejki z plików JPG bezpośrednio w czatach.</string>
+    <string name="status_ready">Klawiatura jest aktywna i domyślna</string>
+    <string name="status_enabled_not_default">Włączona — ustaw jako domyślną</string>
+    <string name="status_disabled">Wymaga włączenia w ustawieniach</string>
+    <string name="step_one_title">1. Włącz klawiaturę</string>
+    <string name="step_one_desc">Aktywuj „Klawiatura FotoEmoji” w ustawieniach systemu.</string>
+    <string name="step_one_action">Otwórz ustawienia</string>
+    <string name="step_one_done">Włączona</string>
+    <string name="step_two_title">2. Ustaw jako domyślną</string>
+    <string name="step_two_desc">Otwórz aplikacje domyślne w systemie lub użyj szybkiego przełącznika klawiatur.</string>
+    <string name="step_two_action">Otwórz aplikacje domyślne</string>
+    <string name="step_two_picker_action">Wybierz klawiaturę (szybkie okno)</string>
+    <string name="step_two_done">Domyślna</string>
+    <string name="stats_emojis">Dodane JPG</string>
+    <string name="stats_sent">Wysłane</string>
+    <string name="stats_favorites">Ulubione</string>
+    <string name="test_box_title">Przetestuj klawiaturę</string>
+    <string name="test_box_desc">Kliknij pole poniżej, otwórz Klawiaturę FotoEmoji i wyślij swoje zdjęcie JPG lub tekst.</string>
+    <string name="test_box_placeholder">Napisz coś lub wyślij JPG emoji…</string>
+    <string name="test_box_clear">Wyczyść</string>
+    <string name="test_box_send">Wyślij</string>
+    <string name="info_how_it_works_title">Jak działają emoji z JPG na Androidzie?</string>
+    <string name="info_how_it_works_body">System Android nie pozwala klawiaturom podmieniać czcionki Unicode. FotoEmoji wysyła Twoje pliki JPG/PNG jako szybkie naklejki (Rich Content) prosto do WhatsApp, Messengera, Wiadomości, Telegrama, Discorda i innych czatów. W aplikacjach bez obsługi naklejek obraz trafia do schowka.</string>
+
+    <!-- Library -->
+    <string name="library_title">Moje Emoji z JPG</string>
+    <string name="library_subtitle">Dodaj zdjęcia i wyślij je jednym dotknięciem w klawiaturze.</string>
+    <string name="fab_add_jpg">Dodaj JPG</string>
+    <string name="filter_all">Wszystkie</string>
+    <string name="filter_favorites">Ulubione</string>
+    <string name="category_reactions">Reakcje</string>
+    <string name="category_funny">Śmieszne</string>
+    <string name="category_memes">Memy</string>
+    <string name="category_other">Inne</string>
+    <string name="empty_library_title">Brak własnych emoji</string>
+    <string name="empty_library_desc">Wybierz zdjęcie JPG z galerii, a automatycznie przerobimy je na wygodne emoji do wysyłania z klawiatury.</string>
+    <string name="empty_library_cta">Dodaj pierwsze zdjęcie</string>
+    <string name="creator_title">Nowe emoji z JPG</string>
+    <string name="creator_edit_title">Edytuj emoji</string>
+    <string name="creator_name_label">Nazwa (opcjonalnie)</string>
+    <string name="creator_name_placeholder">np. Szok, Kotek, OK</string>
+    <string name="creator_shape_label">Kształt</string>
+    <string name="shape_rounded">Zaokrąglony</string>
+    <string name="shape_circle">Koło</string>
+    <string name="shape_square">Pełny kadr</string>
+    <string name="creator_size_label">Rozmiar wysyłanego obrazu</string>
+    <string name="size_small">Emoji (160 px)</string>
+    <string name="size_medium">Standard (256 px)</string>
+    <string name="size_large">Naklejka (512 px)</string>
+    <string name="creator_category_label">Kategoria</string>
+    <string name="creator_favorite_label">Dodaj do ulubionych</string>
+    <string name="creator_save">Zapisz emoji</string>
+    <string name="creator_delete">Usuń</string>
+    <string name="creator_cancel">Anuluj</string>
+    <string name="creator_processing">Zapisywanie…</string>
+    <string name="msg_emoji_saved">Zapisano! Jest już widoczne w klawiaturze.</string>
+    <string name="msg_emoji_deleted">Usunięto emoji.</string>
+    <string name="msg_emoji_error">Nie udało się wczytać wybranego obrazu.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Studio iOS 27 Glass</string>
+    <string name="settings_subtitle">Personalizuj szkło, kolory, kształt klawiszy i zachowanie klawiatury na żywo.</string>
+    <string name="pref_theme_title">Styl szkła i motyw</string>
+    <string name="theme_glass_light">iOS 27 Jasny</string>
+    <string name="theme_glass_dark">iOS 27 Ciemny</string>
+    <string name="theme_system">Systemowy</string>
+    <string name="theme_ocean">Ocean</string>
+    <string name="theme_lavender">Lawenda</string>
+    <string name="theme_coral">Koralowy</string>
+    <string name="theme_mint">Mięta</string>
+    <string name="theme_oled">OLED</string>
+    <string name="pref_accent_title">Kolor akcentu</string>
+    <string name="pref_geometry_title">Kształt i szkło</string>
+    <string name="pref_radius_label">Zaokrąglenie klawiszy</string>
+    <string name="pref_opacity_label">Krycie szkła (efekt blur)</string>
+    <string name="pref_font_size_label">Rozmiar liter</string>
+    <string name="pref_spacing_label">Odstępy między klawiszami</string>
+    <string name="pref_spacebar_label">Tekst na spacji</string>
+    <string name="pref_spacebar_placeholder">np. spacja lub FotoEmoji</string>
+    <string name="pref_border_glow">Połyskująca krawędź szkła</string>
+    <string name="pref_border_glow_desc">Delikatna jasna obwódka Liquid Glass wokół każdego klawisza.</string>
+    <string name="pref_key_popup">Podgląd litery po dotknięciu</string>
+    <string name="pref_key_popup_desc">Pływający szklany dymek z powiększoną literą jak w iOS.</string>
+    <string name="pref_reset_ios27">Przywróć styl iOS 27</string>
+    <string name="pref_open_default_apps">Otwórz aplikacje domyślne</string>
+    <string name="pref_light">Jasny</string>
+    <string name="pref_height_title">Wysokość klawiszy</string>
+    <string name="height_compact">Kompaktowa</string>
+    <string name="height_normal">Normalna</string>
+    <string name="height_tall">Wysoka</string>
+    <string name="pref_haptics">Wibracje przy kliknięciu</string>
+    <string name="pref_haptics_desc">Delikatne stuknięcie przy naciskaniu klawiszy.</string>
+    <string name="pref_sound">Dźwięk kliknięcia</string>
+    <string name="pref_sound_desc">Klasyczny cichy dźwięk klawiatury systemowej.</string>
+    <string name="pref_number_row">Pokaż rząd cyfr</string>
+    <string name="pref_number_row_desc">Dodatkowy pasek 1–0 nad literami QWERTY.</string>
+    <string name="pref_polish_strip">Pasek polskich znaków</string>
+    <string name="pref_polish_strip_desc">Szybkie ą ć ę ł ń ó ś ź ż nad klawiaturą (działają też przez długie przytrzymanie litery).</string>
+    <string name="pref_preview_title">Podgląd klawiatury na żywo</string>
+    <string name="pref_open_ime_settings">Ustawienia klawiatur</string>
+    <string name="pref_switch_ime">Przełącz klawiaturę (okno)</string>
+    <string name="faq_title">Wskazówki</string>
+    <string name="faq_polish_chars">Polskie znaki wpiszesz jednym dotknięciem paska nad literami lub przytrzymując literę (np. a → ą, z → ź/ż).</string>
+    <string name="faq_formats">Obsługujemy obrazy JPG, JPEG, PNG i WebP wybierane bezpiecznie przez systemowy Selektor Zdjęć bez proszenia o dostęp do całej galerii.</string>
+
+    <!-- IME Messages -->
+    <string name="ime_copied_fallback">Ta aplikacja nie obsługuje naklejek — skopiowano do schowka!</string>
+    <string name="ime_empty_custom">Brak JPG — kliknij +, aby dodać</string>
+    <string name="ime_tab_jpg">JPG</string>
+    <string name="ime_tab_emoji">Emoji</string>
+    <string name="ime_send_error">Nie udało się wysłać obrazu.</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_hero_banner">Ilustracja klawiatury FotoEmoji z naklejkami</string>
+    <string name="cd_empty_stickers">Pusty album naklejek</string>
+    <string name="cd_add_jpg">Dodaj nowe emoji ze zdjęcia JPG</string>
+    <string name="cd_favorite">Ulubione</string>
+    <string name="cd_clear_chat">Wyczyść testową rozmowę</string>
+    <string name="cd_send_message">Wyślij wiadomość testową</string>
+    <string name="cd_custom_emoji_preview">Podgląd własnego emoji JPG</string>
+</resources>

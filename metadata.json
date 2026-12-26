@@ -1,0 +1,6 @@
+{
+  "name": "FotoEmoji",
+  "description": "Własna klawiatura Android z możliwością dodawania i wysyłania własnych emoji oraz naklejek ze zdjęć JPG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
